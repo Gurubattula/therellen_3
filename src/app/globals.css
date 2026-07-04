@@ -1,20 +1,20 @@
 @import "tailwindcss";
 
 :root {
-  --therallen-blue: #8B1E3F;
-  --therallen-cyan: #D4A017;
-  --therallen-green: #C2416D;
-  --therallen-magenta: #701A35;
-  --therallen-orange: #8B1E3F;
-  --therallen-yellow: #FFF8F6;
-  --therallen-black: #4A1D2F;
+  --therallen-blue: #7C3AED;
+  --therallen-cyan: #A855F7;
+  --therallen-green: #6D28D9;
+  --therallen-magenta: #9333EA;
+  --therallen-orange: #C084FC;
+  --therallen-yellow: #E9D5FF;
+  --therallen-black: #334155;
   --therallen-white: #FFFFFF;
-  --therallen-light: #FFF8F6;
-  --therallen-secondary: #6B7280;
-  --therallen-border: #E7D8D2;
+  --therallen-light: #F8FAFC;
+  --therallen-secondary: #64748B;
+  --therallen-border: #E2E8F0;
   
   --background: #FFFFFF;
-  --foreground: #6B7280;
+  --foreground: #64748B;
 }
 
 @theme inline {
@@ -29,17 +29,12 @@
   --color-therallen-light: var(--therallen-light);
   --color-therallen-secondary: var(--therallen-secondary);
   
-  --color-slate-50: #FFF8F6;
-  --color-slate-100: #E7D8D2;
-  --color-slate-200: #E7D8D2;
-  --color-slate-300: #D7C7C1;
-  --color-slate-400: #A69690;
-  --color-slate-500: #6B7280;
-  --color-slate-600: #6B7280;
-  --color-slate-700: #6B2C45;
-  --color-slate-800: #4A1D2F;
-  --color-slate-900: #4A1D2F;
-  --color-slate-950: #4A1D2F;
+  --color-slate-50: var(--therallen-light);
+  --color-slate-100: var(--therallen-border);
+  --color-slate-200: var(--therallen-border);
+  --color-slate-500: var(--therallen-secondary);
+  --color-slate-600: var(--therallen-secondary);
+  --color-slate-950: var(--therallen-black);
   
   --font-sans: var(--font-geist-sans), sans-serif;
   --font-mono: var(--font-geist-mono), monospace;
@@ -75,7 +70,7 @@
   background: var(--therallen-white);
 }
 ::-webkit-scrollbar-thumb {
-  background: rgba(139, 30, 63, 0.15);
+  background: rgba(124, 58, 237, 0.15);
   border-radius: 4px;
   border: 2px solid var(--therallen-white);
 }
@@ -117,7 +112,7 @@ html, body {
   background: rgba(255, 255, 255, 0.7);
   backdrop-filter: blur(12px);
   -webkit-backdrop-filter: blur(12px);
-  border: 1px solid rgba(139, 30, 63, 0.08);
+  border: 1px solid rgba(124, 58, 237, 0.08);
 }
 
 .mask-radial-desktop {
@@ -128,7 +123,7 @@ html, body {
 }
 
 .glassmorphism-dark {
-  background: rgba(74, 29, 47, 0.75);
+  background: rgba(24, 17, 39, 0.75);
   backdrop-filter: blur(12px);
   -webkit-backdrop-filter: blur(12px);
   border: 1px solid rgba(255, 255, 255, 0.05);
@@ -136,11 +131,11 @@ html, body {
 
 /* Custom class overrides to support split colors */
 .bg-therallen-black {
-  background-color: #4A1D2F !important;
+  background-color: #181127 !important;
 }
 
 .text-therallen-black {
-  color: #4A1D2F !important;
+  color: #334155 !important;
 }
 
 /* Selection style */

@@ -22,7 +22,9 @@ export default function Hero() {
               Delivery Systems
             </span> <br />
             Engineered for <br className="hidden lg:block" />
-            Global Healthcare
+            <span className="bg-gradient-to-r from-therallen-blue to-therallen-cyan bg-clip-text text-transparent">
+              Global Healthcare
+            </span>
           </h1>
 
           <p className="text-slate-600 text-[16px] sm:text-lg leading-relaxed max-w-xl mb-8">
